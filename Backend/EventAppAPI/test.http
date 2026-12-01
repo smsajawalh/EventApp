@@ -1,0 +1,9 @@
+POST http://127.0.0.1:5000/api/events
+Content-Type: application/json
+
+{
+    "title": "New Year Bash",
+    "owner_id": 11,
+    "start_date": "2026-12-31 20:00:00",
+    "type_of_event": "party"
+}
